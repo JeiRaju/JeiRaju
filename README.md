@@ -1,13 +1,13 @@
 <!-- ═══════════════════════════════════════════════════════════ -->
-<!--              Jei Pratheesh · github.com/JeiRaju            -->
+<!--           Jei Pratheesh · github.com/JeiRaju  v2           -->
 <!-- ═══════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
 ```
-─────────────────────────────────────────────────────────────
-  github.com/JeiRaju                          Adelaide, AU
-─────────────────────────────────────────────────────────────
+──────────────────────────────────────────────────────────────
+  github.com/JeiRaju                             Adelaide, AU
+──────────────────────────────────────────────────────────────
 ```
 
 # Jei Pratheesh. *Still figuring it out.*
@@ -28,8 +28,6 @@ I work with **data** — cleaning it, visualising it, finding the story inside i
 
 I'm curious about the space where **numbers meet meaning**: why patterns exist, not just that they do.
 
-*Also: sometimes I game. Working on a song. Still figuring out the rest.*
-
 </td>
 <td width="4%"></td>
 <td width="44%" valign="top">
@@ -38,8 +36,6 @@ I'm curious about the space where **numbers meet meaning**: why patterns exist, 
 
 ```
 →  Building a data science portfolio worth looking at
-→  Exploring bioinformatics (BRCA-50 gene expression)
-→  Wrangling visualisations in Python & R
 →  Open to grad roles & internships in data
 ```
 
@@ -51,55 +47,28 @@ I'm curious about the space where **numbers meet meaning**: why patterns exist, 
 
 ### Tools I actually use
 
-| Core | Supporting |
-|------|-----------|
-| `Python` `pandas` `scikit-learn` `matplotlib` `R` `ggplot2` | `SQL` `HTML/CSS` `Git` `Jupyter` |
-
----
-
-### Selected work
-
 <table width="100%">
 <tr>
-<td width="48%" valign="top">
+<td valign="top" width="30%">
 
-**[student-stress-visualisation](https://github.com/JeiRaju/student-stress-visualisation-and-analysis)**
+**Daily drivers**
 
-Five custom visualisations exploring mental stress & coping patterns in students — Sankey, radar, ridgeline, sunburst.
-
-`Python` `R`
-
-</td>
-<td width="4%"></td>
-<td width="48%" valign="top">
-
-**[brca50-causal-inference](https://github.com/JeiRaju/brca50-causal-inference-analysis)**
-
-Causal structure learning & Bayesian networks on breast cancer gene expression data.
-
-`R` `bioinformatics`
+`Python` &nbsp; `pandas` &nbsp; `scikit-learn`
+`matplotlib` &nbsp; `R` &nbsp; `ggplot2`
 
 </td>
-</tr>
-<tr><td colspan="3"><br></td></tr>
-<tr>
-<td width="48%" valign="top">
+<td valign="top" width="35%">
 
-**[dominick's-finer-foods](https://github.com/JeiRaju/Visual-Explorations-with-Dominick-s-Finer-Foods-Dataset)**
+**Comfortable**
 
-Retail analytics — pricing, sales, and consumer behaviour through ggplot2 visualisations.
-
-`R` `ggplot2`
+`SQL` &nbsp; `HTML / CSS` &nbsp; `Git`
 
 </td>
-<td width="4%"></td>
-<td width="48%" valign="top">
+<td valign="top" width="35%">
 
-**[clustering-anomaly-detection](https://github.com/JeiRaju/PTENemrepo)**
+**Tooling**
 
-k-means, DBSCAN, hierarchical clustering for anomaly detection in Python & SAS EM.
-
-`Python` `sklearn`
+`Jupyter`
 
 </td>
 </tr>
@@ -109,11 +78,7 @@ k-means, DBSCAN, hierarchical clustering for anomaly detection in Python & SAS E
 
 ### Find me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jei-pratheesh-3b4004194/)
-&nbsp;
-[![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/JeiPratheesh)
-&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/demolisher_raju/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jei-pratheesh-3b4004194/)
 
 ---
 
