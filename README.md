@@ -4,12 +4,6 @@
 
 <div align="center">
 
-```
-──────────────────────────────────────────────────────────────
-  github.com/JeiRaju                             Adelaide, AU
-──────────────────────────────────────────────────────────────
-```
-
 # Jei Pratheesh. *Still figuring it out.*
 
 `MASTER'S STUDENT` &nbsp;·&nbsp; `DATA SCIENCE` &nbsp;·&nbsp; `SOMEWHERE BETWEEN THE DATA AND THE NARRATIVE`
