@@ -11,6 +11,7 @@ I turn messy data into something people can use, and I'm as comfortable gatherin
 | Project | What it does | Built with |
 |---|---|---|
 | [**Outrobe**](https://github.com/JeiRaju/outrobe) | A private wardrobe app that runs on your own computer. It cuts out photos of your clothes and suggests outfits for the weather and occasion, with reasons. | Python, JavaScript |
+| [**TaxMate SA**](https://github.com/JeiRaju/taxmate-sa) | Estimates an Australian tax refund for three financial years and explains every step. Tested against the ATO's published examples. | JavaScript |
 | [**SA rent trends**](https://github.com/JeiRaju/sa-rent-visualisation) | An interactive chart of South Australian government rent data. Median rent rose between the first and last quarter of 2024 in 332 of the 485 suburbs with data for every quarter. | R, D3.js |
 | [**Student stress analysis**](https://github.com/JeiRaju/student-stress-visualisation-and-analysis) | Explores how sleep, social media, study load and coping habits relate to stress in a public survey dataset. | R, ggplot2 |
 
