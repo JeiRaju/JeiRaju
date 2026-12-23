@@ -1,81 +1,25 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--           Jei Pratheesh · github.com/JeiRaju  v2           -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+# Jei Pratheesh
 
-<div align="center">
+**Data scientist and business analyst in Adelaide, South Australia.**
 
-# Jei Pratheesh. *Still figuring it out.*
+I turn messy data into something people can use, and I'm as comfortable gathering the requirements as I am writing the analysis. I have a Master of Data Science from Adelaide University (2026), and before that I worked in Colombo as a business analyst intern and associate project manager, delivering aviation and banking apps.
 
-`MASTER'S STUDENT` &nbsp;·&nbsp; `DATA SCIENCE` &nbsp;·&nbsp; `SOMEWHERE BETWEEN THE DATA AND THE NARRATIVE`
+**Open to roles in Adelaide:** data science, data analysis, business analysis and IT project delivery.
 
-</div>
+## Projects
 
----
+| Project | What it does | Built with |
+|---|---|---|
+| [**Outrobe**](https://github.com/JeiRaju/outrobe) | A private wardrobe app that runs on your own computer. It cuts out photos of your clothes and suggests outfits for the weather and occasion, with reasons. | Python, JavaScript |
+| [**SA rent trends**](https://github.com/JeiRaju/sa-rent-visualisation) | An interactive chart of South Australian government rent data. Median rent rose between the first and last quarter of 2024 in 332 of the 485 suburbs with data for every quarter. | R, D3.js |
+| [**Student stress analysis**](https://github.com/JeiRaju/student-stress-visualisation-and-analysis) | Explores how sleep, social media, study load and coping habits relate to stress in a public survey dataset. | R, ggplot2 |
 
-<table width="100%">
-<tr>
-<td width="52%" valign="top">
+## Skills
 
-### About
+- **Data:** Python, pandas, scikit-learn, R, ggplot2, SQL, PostgreSQL, Power BI
+- **Business analysis and delivery:** requirements gathering, backlog grooming, stakeholder management, risk registers, Agile, Jira, Confluence
+- **Also:** Git, Jupyter, HTML, CSS
 
-I work with **data** — cleaning it, visualising it, finding the story inside it. Currently surviving a master's degree in data science, one analysis at a time.
+## Contact
 
-I'm curious about the space where **numbers meet meaning**: why patterns exist, not just that they do.
-
-</td>
-<td width="4%"></td>
-<td width="44%" valign="top">
-
-### Right now
-
-```
-→  Building a data science portfolio worth looking at
-→  Open to grad roles & internships in data
-```
-
-</td>
-</tr>
-</table>
-
----
-
-### Tools I actually use
-
-<table width="100%">
-<tr>
-<td valign="top" width="30%">
-
-**Daily drivers**
-
-`Python` &nbsp; `pandas` &nbsp; `scikit-learn`
-`matplotlib` &nbsp; `R` &nbsp; `ggplot2`
-
-</td>
-<td valign="top" width="35%">
-
-**Comfortable**
-
-`SQL` &nbsp; `HTML / CSS` &nbsp; `Git`
-
-</td>
-<td valign="top" width="35%">
-
-**Tooling**
-
-`Jupyter`
-
-</td>
-</tr>
-</table>
-
----
-
-### Find me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jei-pratheesh-3b4004194/)
-
----
-
-<div align="right">
-<sub><code>README.md · last updated 2026</code></sub>
-</div>
+[LinkedIn](https://www.linkedin.com/in/jei-pratheesh-3b4004194/)
